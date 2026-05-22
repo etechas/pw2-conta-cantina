@@ -1,1 +1,1 @@
-# pw2-conta-cantina
+# Davih Zampieri Costa e Gabriel Pereira Rodrigues de Araújo
