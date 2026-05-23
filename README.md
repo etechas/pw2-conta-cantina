@@ -1,1 +1,1 @@
-# pw2-conta-cantina
+# Erick Martins de Faria e Gustavo Andrews Meirinho Lencina
