@@ -1,1 +1,1 @@
-# pw2-conta-cantina
+# Gabriel Augusto Pereira Alves, Gustavo Araújo Pereira da Silva
