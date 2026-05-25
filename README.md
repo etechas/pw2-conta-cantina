@@ -1,1 +1,1 @@
-# pw2-conta-cantina
+# Mariana Cherobino e Fernanda Gomes, 2ai
